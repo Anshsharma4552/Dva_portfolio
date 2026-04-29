@@ -50,8 +50,8 @@ I focus on analyzing data, building interactive dashboards, and understanding pa
 ### Installation
 
 ```bash
-git clone https://github.com/Akashgautam25/DVA_Portfolio.git
-cd DVA_Portfolio
+git clone https://github.com/Anshsharma4552/Dva_portfolio.git
+cd Dva_portfolio
 npm install
 npm run dev
 ```
@@ -69,4 +69,4 @@ npm run dev
 
 ## 🌐 Live Portfolio
 
-👉 https://akashgautam25.github.io/DVA_Portfolio/
+👉 https://anshsharma4552.github.io/Dva_portfolio/
