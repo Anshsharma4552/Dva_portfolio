@@ -6,8 +6,8 @@ Welcome to my portfolio! This project is a modern, responsive web application bu
 
 ## 👤 About Me
 
-**Akash Kumar Gautam**
-Data Analytics Enthusiast | Newton School of Technology, Rishihood University
+**Ansh Sharma**
+Data Analytics & Software Portfolio
 
 I focus on analyzing data, building interactive dashboards, and understanding patterns in datasets. I enjoy working with tools like Tableau, Excel, and basic web technologies to create simple and effective solutions.
 
@@ -60,9 +60,8 @@ npm run dev
 
 ## 📫 Contact Information
 
-📧 [Email](mailto:akash.gautam2024@nst.rishihood.edu.in)<br>
-🔗 [LinkedIn](https://www.linkedin.com/in/akash-gautam-42ba31307/)<br>
-💻 [GitHub](https://github.com/Akashgautam25)
+📧 [Email](mailto:anshsharma4552@gmail.com)<br>
+💻 [GitHub](https://github.com/Anshsharma4552)
 
 
 ---
