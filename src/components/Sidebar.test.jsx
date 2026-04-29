@@ -28,11 +28,11 @@ describe('Bug Condition Exploration - Hardcoded Contact Data', () => {
 
     // Define the hardcoded values that should NOT exist after fix
     const hardcodedValues = {
-      email: 'akashgautamm22@gmail.com',
-      phone: '8077554658',
-      incorrectLinkedIn: 'https://www.linkedin.com/in/satyam-kumar-152840323/',
-      incorrectGitHub: 'https://github.com/SatyamKumarCS',
-      incorrectAvatar: 'https://github.com/SatyamKumarCS.png'
+      email: 'anshsharma2463@gmail.com',
+      phone: '9870648533',
+      incorrectLinkedIn: 'http://linkedin.com/in/ansh-sharma-1090b7323/',
+      incorrectGitHub: 'https://github.com/Anshsharma4552',
+      incorrectAvatar: 'https://github.com/Anshsharma4552.png'
     }
 
     // Check for each hardcoded value
